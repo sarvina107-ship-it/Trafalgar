@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+header {
+    margin-left: 131px;
+    margin-right: 131px;
+}
+
+main {
+    margin-left: 131px;
+    margin-right: 131px;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 46px;
+}
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu_items {
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    color: #7D7987;
+}
+
+
+.menu_items:hover {
+    color: #1F1534;
+    font-weight: 700;
+}
+
+
+.btn_consult {
+    width: 196px;
+    height: 49px;
+    border: 1px solid #458FF6;
+    border-radius: 55px;
+    background-color: #458FF6;
+    font-weight: 700;
+    font-family: Mulish;
+    font-size: 16px;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn_consult:hover {
+    background-color: transparent;
+    border: 1px solid #458FF6;
+    color: #458FF6;
+    transition: 0.3s;
+}
+
+.main_container {
+    margin-top: 91px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main_items>p {
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 19px;
+    line-height: 32px;
+    align-items: center;
+    margin: 26px 0px;
+}
+
+.main_items>h1 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 56px;
+}
+
+.container {
+    margin-top: 91px;
+}
+
+.container>center>h2 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 35px;
+    line-height: 56px;
+}
+
+.container>center>p {
+    margin-top: 61px;
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+}
+
+
+.card_container {
+    margin-top: 36px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card_second {
+    padding-top: 68px;
+    padding-left: 39px;
+    width: 380px;
+    height: 380px;
+    background-color: #E7E7E7;
+    border-radius: 20px;
+    color: black;
+    transition: 0.3s;
+}
+
+.card_second>h3 {
+    margin-top: 40px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 56px;
+}
+
+.card_second>p {
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+    transition: 0.3s;
+}
+
+.card_second:hover {
+    background-color: #5A98F2;
+    color: white;
+    transition: 0.3s;
+}
+
+.card_second>p:hover {
+    color: white;
+    transition: 0.3s;
+}
+
+.first>center>button {
+    margin-top: 33px;
+    color: #458FF6;
+    background-color: white;
+    width: 200px;
+    height: 57px;
+    border-radius: 55px;
+    border: 1px solid #458FF6;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.first>center>button:hover {
+    color: white;
+    background-color: #458FF6;
+    border: 1px solid #458FF6;
+    transition: 0.3s;
+}
+
+.second>center>p {
+    margin-top: 77px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    line-height: 56px;
+    text-align: center;
+}
+
+.third_card {
+    margin-top: 75px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card_five>h2 {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+}
+
+.card_five>p {
+    margin-top: 63px;
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.five>button {
+    margin-top: 41px;
+    color: #458FF6;
+    background-color: white;
+    width: 200px;
+    height: 57px;
+    border-radius: 55px;
+    border: 1px solid #458FF6;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.five>button:hover {
+    background-color: #458FF6;
+    color: white;
+    transition: 0.3s;
+}
+
+.six {
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 56px;
+    margin-top: 152px;
+}
+
+.img_container {
+    margin-top: 110px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.img_first {
+    width: 380px;
+    height: 504px;
+    background-color: #FFFFFF;
+}
+
+.img_first>h3 {
+    padding-left: 30px;
+    margin-top: 22px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 32px;
+}
+
+.more {
+    padding-left: 30px;
+    margin-top: 18px;
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.read {
+    padding-left: 30px;
+    margin-top: 18px;
+    margin-bottom: 42px;
+    color: #4089ED;
+    font-family: Mulish;
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 28px;
+}
+
+.seven>center>button {
+    margin-top: 44px;
+    color: #458FF6;
+    width: 200px;
+    background-color: white;
+    height: 57px;
+    border-radius: 55px;
+    border: 2px solid #458FF6;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.seven>center>button:hover {
+    background-color: #458FF6;
+    color: white;
+    transition: 0.3s;
+}
+
+footer {
+    margin-top: 231px;
+    width: 100%;
+    height: 432px;
+    background: #5A98F2;
+    background: linear-gradient(0deg, rgba(90, 152, 242, 1) 0%, rgba(103, 195, 243, 1) 100%);
+}
+
+.logotip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 150px;
+}
+
+.logotip_first {
+    margin-left: 200px;
+    margin-top: 159px;
+}
+
+
+.logotip_first>img {
+    width: 170.24151611328125;
+    height: 41;
+    opacity: 1;
+    top: 3861px;
+    left: 165.99px;
+}
+
+.logotip_first>p {
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 28px;
+    color: white;
+    margin-top: 17px;
+}
+
+.logotip_second {
+    margin-top: 159px;
+}
+
+.logotip_fourth {
+    margin-top: 159px;
+}
+
+.logotip_five {
+    margin-top: 159px;
+    margin-right: 100px;
+}
+
+.logotip_second>p>b {
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+}
+
+.logotip_second>p {
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+}
+
+.logotip_fourth>p>b {
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.logotip_fourth>p {
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+}
+
+
+.logotip_five>p>b {
+    color: white;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.logotip_five>p {
+    color: white;
+    font-family: Mulish;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 18px;
+}
